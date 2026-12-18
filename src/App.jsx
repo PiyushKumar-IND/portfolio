@@ -7,7 +7,8 @@ import About from "./Pages/About";
 import Tech from "./Pages/Tech";
 import Project from "./Pages/Project";
 import Contact from "./Pages/Contact";
-
+import WhatsAppFloat from "./Pages/WhatsAppFloat"
+import CallFloat from "./Pages/CallFloat"
 export default function App() {
   return (
     <>
@@ -19,6 +20,8 @@ export default function App() {
         <Tech />
         <Project />
         <Contact />
+        <WhatsAppFloat/>
+        <CallFloat/>
       </main>
       <Footer />
     </>
